@@ -196,3 +196,25 @@ MIT for repository code and instructions. Vendored nodekit/library retain their
 [original license](prompts/garden/vendor/LICENSE.video-to-blender).
 Datasets and third-party media retain their own terms; the code license does not grant
 rights to those assets. See [CREDITS.md](CREDITS.md).
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026gaussiansplattoblendernodes,
+  author       = {Gökay Aydoğan},
+  title        = {{World to World Mapping}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/gaussian-splat-to-blender-nodes}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/gaussian-splat-to-blender-nodes}
+}
+```
+
+</details>
