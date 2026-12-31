@@ -34,7 +34,7 @@ for name in files:
             errors.append(f"Possible credential: {name}")
     if p.suffix == ".md":
         for dest in re.findall(r"\]\(([^)]+)\)", p.read_text()):
-            if "://" in dest or dest.startswith("#"):
+            if "://" in dest or dest.startswith("#") or dest.lower().startswith("mailto:"):
                 continue
             target = (p.parent/dest.split("#")[0]).resolve()
             if not target.exists():
